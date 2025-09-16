@@ -1,0 +1,80 @@
+[
+  {
+    "id": 0,
+    "email": "sample@gmail.com",
+    "firstName": "Sample",
+    "lastName": "User",
+    "dateofbirth": "1990-08-01",
+    "startDate": "2023-01-01",
+    "isActive": true,
+    "age": 33
+  },
+  {
+    "id": 1,
+    "email": "joe@example.com",
+    "firstName": "Joe",
+    "lastName": "Doe",
+    "dateofbirth": "1992-05-15",
+    "startDate": "2023-02-01",
+    "isActive": false,
+    "age": 40
+  },
+  {
+    "id": 2,
+    "email": "sarah@example.com",
+    "firstName": "Sarah",
+    "lastName": "Smith",
+    "dateofbirth": "1988-12-20",
+    "startDate": "2023-03-01",
+    "isActive": true,
+    "age": 20
+  },
+  {
+    "id": 3,
+    "email": "john@example.com",
+    "firstName": "John",
+    "lastName": "sina",
+    "dateofbirth": "1988-12-20",
+    "startDate": "2023-03-01",
+    "isActive": true,
+    "age": 25
+  },
+  {
+    "id": 4,
+    "firstName": "Ankit",
+    "lastName": "Jain",
+    "startDate": "2005-12-19",
+    "age": "42"
+  },
+  {
+    "id": 5,
+    "firstName": "Anky",
+    "lastName": "Jain",
+    "startDate": "2009-12-19",
+    "age": "40"
+  },
+  {
+    "id": 6,
+    "firstName": "aa",
+    "lastName": "bb",
+    "startDate": "2003-12-10",
+    "age": "30",
+    "isActive": "yes"
+  },
+  {
+    "id": 7,
+    "firstName": "aaa",
+    "lastName": "bbb",
+    "startDate": "2005",
+    "age": "40",
+    "isActive": false
+  },
+  {
+     "id": 8,
+    "firstName": "aaaaa",
+    "lastName": "bbb",
+    "startDate": "2005",
+    "age": "30",
+    "isActive": false
+  }
+]
