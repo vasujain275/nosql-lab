@@ -1,0 +1,28 @@
+meta {
+  name: Create Employee
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base}}/employees
+  body: json
+  auth: inherit
+}
+
+body:json {
+    {
+      "id": 9,
+      "email": "sample9@gmail.com",
+      "firstName": "Sample9",
+      "lastName": "User",
+      "dateofbirth": "1990-08-01",
+      "startDate": "2023-01-01",
+      "isActive": true,
+      "age": 39
+    }
+}
+
+settings {
+  encodeUrl: true
+}

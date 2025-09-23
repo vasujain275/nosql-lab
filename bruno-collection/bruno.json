@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Employee CRUD NoSql",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

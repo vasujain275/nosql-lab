@@ -1,0 +1,27 @@
+meta {
+  name: Update Employee
+  type: http
+  seq: 6
+}
+
+put {
+  url: {{base}}/employees/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "updated.joe@example.com",
+    "firstName": "Joseph",
+    "lastName": "Doe",
+    "dateofbirth": "1992-05-15",
+    "startDate": "2023-02-01",
+    "isActive": true,
+    "age": 31
+  }
+}
+
+settings {
+  encodeUrl: true
+}
